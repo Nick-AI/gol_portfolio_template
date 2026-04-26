@@ -2,6 +2,8 @@
 
 A clean, minimal portfolio site built with [Eleventy (11ty)](https://www.11ty.dev/). Features dark/light theme toggle, animated Game of Life backdrop, skills typewriter effect, responsive navigation, and sections for experience, projects, publications, and blog posts.
 
+For a demo, check https://nick-ai.github.io/.
+
 ## Quick Start
 
 ```bash
