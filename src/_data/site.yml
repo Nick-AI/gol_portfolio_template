@@ -1,0 +1,32 @@
+title: Your Name
+shortTitle: Your Name
+tagline: Your Professional Title
+bio: >-
+  A brief one- or two-sentence summary of what you do. This appears on the homepage hero section.
+url: https://yourusername.github.io
+
+nav:
+  - label: About
+    url: /about/
+  - label: Experience
+    url: /experience/
+  - label: Publications
+    url: /publications/
+  - label: Projects
+    url: /projects/
+  - label: Blog
+    url: /blog/
+
+social:
+  - label: GitHub
+    url: https://github.com/yourusername
+    icon: github
+  - label: LinkedIn
+    url: https://linkedin.com/in/yourusername
+    icon: linkedin
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=XXXXXXX
+    icon: scholar
+  - label: CV
+    url: /assets/resume.pdf
+    icon: cv

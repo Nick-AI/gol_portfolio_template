@@ -1,0 +1,11 @@
+- category: Programming
+  items: Python, JavaScript, TypeScript, Go, Rust, SQL
+
+- category: Frameworks
+  items: React, Node.js, Django, Flask, TensorFlow, PyTorch
+
+- category: Tools
+  items: Git, Docker, AWS, GCP, Linux, CI/CD
+
+- category: Languages
+  items: English (fluent), Spanish (conversational)

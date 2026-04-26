@@ -1,0 +1,17 @@
+- degree: Ph.D., Your Field
+  institution: University Name
+  year: 2025
+  gpa: "4.0/4.0"
+  focus: "Your research focus | Advisor: Dr. Advisor Name"
+
+- degree: M.S., Your Field
+  institution: University Name
+  year: 2020
+  gpa: "3.9/4.0"
+  focus: "Your focus area | Advisor: Dr. Advisor Name"
+
+- degree: B.S., Your Field
+  institution: University Name
+  year: 2018
+  gpa: "4.0/4.0"
+  focus: "Honors, awards, or focus area"

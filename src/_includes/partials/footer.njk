@@ -1,0 +1,13 @@
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <span>&copy; {{ "" | year }} {{ site.shortTitle }}</span>
+    <div class="site-footer__links">
+      <a href="/assets/resume.pdf" class="site-footer__link" target="_blank" rel="noopener">CV</a>
+      {% for link in site.social %}
+      {% if link.icon == "linkedin" %}
+      <a href="{{ link.url }}" class="site-footer__link" target="_blank" rel="noopener">Contact</a>
+      {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</footer>

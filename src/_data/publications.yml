@@ -1,0 +1,38 @@
+journal:
+  - title: "Your Journal Paper Title"
+    authors: "Your Name et al."
+    venue: "Journal Name, Volume(Issue):Pages"
+    year: 2025
+    link: "https://doi.org/your-doi"
+
+  - title: "Another Journal Paper"
+    authors: "Your Name, Coauthor Name"
+    venue: "Another Journal 12(3):456-789"
+    year: 2024
+    link: "https://doi.org/your-doi"
+
+  - title: "Paper In Preparation"
+    authors: "Your Name et al."
+    venue: "Target Journal"
+    year: 2025
+    status: "In preparation"
+
+conference:
+  - title: "Your Conference Paper Title"
+    authors: "Your Name et al."
+    venue: "Conference Name, pp. 100-110"
+    year: 2024
+    link: "https://doi.org/your-doi"
+
+  - title: "Another Conference Paper"
+    authors: "Your Name, Coauthor"
+    venue: "Workshop Name"
+    year: 2023
+    link: "https://example.com/paper"
+
+theses:
+  - title: "Your Dissertation Title"
+    authors: "Your Name"
+    venue: "Ph.D. Dissertation"
+    year: 2025
+    file: "dissertation.pdf"

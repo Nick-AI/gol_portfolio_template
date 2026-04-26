@@ -1,0 +1,46 @@
+---
+layout: layouts/page.njk
+title: About
+description: Background, education, and skills.
+permalink: /about/
+---
+
+<div class="prose">
+  <p>
+    Write your full bio here. Talk about your background, current role,
+    and what drives your work. This is the place for a more detailed
+    introduction than the homepage blurb.
+  </p>
+
+  <p>
+    Add a second paragraph about your specific interests, research focus,
+    or professional philosophy. What problems do you care about? What
+    approach do you bring?
+  </p>
+</div>
+
+<div class="section">
+  <h2 class="section__title">Education</h2>
+  <div style="margin-top: var(--space-lg);">
+    {% for entry in education %}
+    <div class="timeline-entry">
+      <span class="timeline-entry__date">{{ entry.year }}</span>
+      <h3 class="timeline-entry__title">{{ entry.degree }}</h3>
+      <p class="timeline-entry__company">{{ entry.institution }} &mdash; GPA: {{ entry.gpa }}</p>
+      <p style="color: var(--color-text-muted); font-size: var(--text-sm);">{{ entry.focus }}</p>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+<div class="section" id="skills">
+  <h2 class="section__title">Skills</h2>
+  <div style="margin-top: var(--space-lg);">
+    {% for group in skills %}
+    <div style="margin-bottom: var(--space-lg);">
+      <h3 style="font-size: var(--text-lg); margin-bottom: var(--space-sm);">{{ group.category }}</h3>
+      <p style="color: var(--color-text-muted);">{{ group.items }}</p>
+    </div>
+    {% endfor %}
+  </div>
+</div>
